@@ -25,6 +25,7 @@ nav{position:absolute;left:50%;transform:translateX(-50%)}
 nav button,.tools button{height:39px;border-radius:11px;font-weight:500;font-size:15px}
 nav button{padding:0 19px}
 .tools button{width:41px}
+#github-link{order:3;display:inline-flex;align-items:center;justify-content:center;width:41px;height:39px;flex:none;border-radius:11px;color:#fff;text-decoration:none;transition:background-color .16s,color .16s;touch-action:manipulation}#github-link svg{width:20px;height:20px;fill:currentColor;flex:none}#github-link:hover{background:#ffffff1f;color:var(--cream)}#github-link:active{transform:translateY(1px)}#github-link:focus-visible{outline:2px solid var(--cream);outline-offset:4px}
 .tools:before,nav:before{content:"";width:1px;height:19px;background:var(--line);margin:0 3px;order:1}
 #full,#teach{order:2}
 #teach{color:#ffe3b0;padding:0 15px}
@@ -75,7 +76,7 @@ input::-moz-range-thumb{background:var(--cream);width:14px;height:14px;border-ra
 #startup svg{color:var(--cream);height:74px;width:74px}#startup small{font-size:14px;letter-spacing:.06em}
 #startup.ready{opacity:0;pointer-events:none}
 @media(max-width:960px),(max-height:640px){
- header{top:14px}.brand{gap:7px}.brand svg{width:36px;height:36px}.brand span{font-size:10px}h1{font-size:18px}nav button{padding:0 12px;font-size:13px;gap:6px}nav button,.tools button{height:33px}.tools button{width:32px}
+ header{top:14px}.brand{gap:7px}.brand svg{width:36px;height:36px}.brand span{font-size:10px}h1{font-size:18px}nav button{padding:0 12px;font-size:13px;gap:6px}nav button,.tools button{height:33px}.tools button{width:32px}#github-link{width:32px;height:33px}#github-link svg{width:18px;height:18px}
  #dock{padding:10px 13px;bottom:max(13px,env(safe-area-inset-bottom));gap:14px}#play{width:41px;height:41px}
  .param{width:clamp(131px,21vw,177px);font-size:13px}output{font-size:17px}.actions button{min-width:42px;height:43px;font-size:11px}
  #panel{padding:15px;width:268px;height:236px;max-height:calc(100dvh - 161px)}
@@ -183,7 +184,7 @@ input::-moz-range-thumb{background:var(--cream);width:14px;height:14px;border-ra
 <button data-view="2" title="轮轨透视 (2)" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M12 3v7m0 4v7M3 12h7m4 0h7M6 6l4.5 4.5m3 3L18 18M6 18l4.5-4.5m3-3L18 6"/></svg>轮轨透视</button>
 <button id="teach" aria-haspopup="dialog" aria-controls="lesson" title="课堂讲解 (3)"><svg viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14M6 9h2m-2 4h2m8-4h2m-2 4h2"/></svg>课堂讲解</button>
 </nav>
-<div class="tools glass"><button id="sound" aria-label="静音" title="静音 (M)" aria-pressed="true"><svg viewBox="0 0 24 24"><use href="#speaker"/></svg></button><button id="full" title="全屏 (F)" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button></div>
+<div class="tools glass"><button id="sound" aria-label="静音" title="静音 (M)" aria-pressed="true"><svg viewBox="0 0 24 24"><use href="#speaker"/></svg></button><button id="full" title="全屏 (F)" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button><a id="github-link" href="https://github.com/Skyy-UI/train-curve-lab" target="_blank" rel="noopener noreferrer" title="查看 GitHub 开源项目（新标签页）" aria-label="查看 GitHub 开源项目（新标签页）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.5-.29-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.15a10.79 10.79 0 0 1 5.64 0c2.15-1.45 3.1-1.15 3.1-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.77 1.04.77 2.1v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/></svg></a></div>
 </header>
 <div id="labels" hidden><button class="rail" id="outside" hidden>外轨<svg><use href="#zoomic"/></svg></button><button class="rail" id="inside" hidden>内轨<svg><use href="#zoomic"/></svg></button></div>
 <section id="panel" class="glass" hidden>
